@@ -1,4 +1,4 @@
-@import '@fancy-ui-lib/fancy-ui/styles';
+@import 'fancy-ui-lib/styles';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
